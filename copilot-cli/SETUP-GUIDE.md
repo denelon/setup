@@ -251,3 +251,18 @@ Copilot CLI supports plugins for specialized capabilities. Install them with:
 ```
 
 Check available plugins in the Copilot CLI plugin marketplace.
+
+### Git Identity
+
+Set your commit author identity explicitly rather than relying on Git's per-machine auto-detection (it guesses from your OS name and `username@hostname`, which is fragile and may not match your GitHub account):
+
+```powershell
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+```
+
+Tips:
+
+- Use an email that's **verified on your GitHub account** so commits link to your profile. For privacy on public repos, consider your GitHub `noreply` address (`ID+username@users.noreply.github.com`).
+- If you work across multiple GitHub accounts or enterprises (e.g., a personal account and a GitHub Enterprise Managed User), the author name/email can be the **same everywhere** — what differs is the authenticating account/credentials, handled by the remote URL and your credential manager, not `user.name`/`user.email`.
+- If a specific repo needs a different identity, override it locally: `git config --local user.email "other@example.com"`.
