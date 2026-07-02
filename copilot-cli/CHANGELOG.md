@@ -4,6 +4,12 @@ All notable changes to the Copilot CLI setup guide are documented here.
 
 This changelog helps you follow the evolution of the guide and adopt new improvements as they're published.
 
+## 2026-07-02
+
+### Added
+
+- **Git Identity section** — New guidance under "Additional Copilot CLI Configuration" on setting an explicit global commit author identity instead of relying on Git's fragile per-machine auto-detection. Covers verified/noreply email choice for privacy, working across multiple GitHub accounts or Enterprise Managed Users (same author identity, different credentials), and per-repo overrides.
+
 ## 2026-05-07
 
 ### Added
