@@ -4,6 +4,11 @@ This guide creates a Git-backed Getting Things Done system that Copilot CLI can 
 devices. It is designed for both new users and people who already have task lists, instructions,
 skills, calendars, or project systems they do not want to lose.
 
+Before designing the repository, read the
+[GTD research primer](starter/reference/gtd-research-primer.md). It summarizes the official
+framework, related cognitive-science evidence, implementation implications, and important limits on
+what the research establishes.
+
 ## Design Principles
 
 1. **Preserve before migrating.** Inventory and back up existing systems first.
@@ -98,6 +103,7 @@ and remove example entries that do not apply.
 | Tickler | `tickler/YYYY-MM-DD.md` |
 | Areas of Focus | `reference/areas-of-focus.md` |
 | Higher Horizons | `reference/horizons/` |
+| Method and research primer | `reference/gtd-research-primer.md` |
 | Completed support | `reference/completed/` |
 | Machine-readable sources | `todos/sources.yml` |
 

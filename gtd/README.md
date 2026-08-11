@@ -11,6 +11,8 @@ This starter provides:
 - Stable IDs and single ownership for durable commitments.
 - A structural integrity validator and objective health metrics.
 - Sanitized `todo-list`, `gtd-weekly-review`, and `gtd-health-score` Copilot CLI skills.
+- A research primer connecting the implementation to official GTD guidance and relevant
+  cognitive-science evidence.
 - Privacy boundaries that keep raw email, calendar, meeting, and confidential source material in
   their authoritative systems.
 
@@ -27,11 +29,12 @@ Follow this guide:
 https://github.com/denelon/setup/blob/main/gtd/SETUP-GUIDE.md
 
 Before changing anything:
-1. Inventory my existing task lists, GTD files, Copilot instructions, and GTD-related skills.
-2. Back them up and identify which system currently owns each commitment.
-3. Propose a migration that preserves stable context and avoids duplicate task ownership.
-4. Show me what will be imported, merged, left in place, or retired.
-5. Do not copy raw email, calendar bodies, meeting links, confidential documents, or secrets.
+1. Read the starter's GTD research primer and explain the method, evidence, and limitations.
+2. Inventory my existing task lists, GTD files, Copilot instructions, and GTD-related skills.
+3. Back them up and identify which system currently owns each commitment.
+4. Propose a migration that preserves stable context and avoids duplicate task ownership.
+5. Show me what will be imported, merged, left in place, or retired.
+6. Do not copy raw email, calendar bodies, meeting links, confidential documents, or secrets.
 
 After I approve the plan, help me create or reuse a private repository, copy and personalize the
 starter, migrate my commitments, validate the result, register the included skills, and verify the
@@ -46,6 +49,7 @@ multi-device workflow.
 | [starter/](starter/) | Copyable private GTD repository scaffold |
 | [starter/skills/](starter/skills/) | Reusable Copilot CLI skills |
 | [starter/scripts/](starter/scripts/) | Integrity and health tooling |
+| [GTD research primer](starter/reference/gtd-research-primer.md) | Method, evidence, implementation implications, and limitations |
 | [CHANGELOG.md](CHANGELOG.md) | Public starter history |
 
 ## Important Boundaries

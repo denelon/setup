@@ -25,6 +25,7 @@ and professional commitments.
 | GTD health | `reviews/health/` |
 | Tickler | `tickler/` |
 | Reference | `reference/` |
+| Method and research primer | `reference/gtd-research-primer.md` |
 | Areas of Focus | `reference/areas-of-focus.md` |
 | Higher Horizons | `reference/horizons/` |
 | Source registry | `todos/sources.yml` |
