@@ -11,6 +11,7 @@ v2/          — Curated v2 configuration (schema 0.2)
 v3/          — Curated v3 configuration (dscv3 schema)
 docs/        — Guides: lifecycle, migration, ecosystem wishlist
 copilot-cli/ — Public Copilot CLI setup guide (synced from private repo)
+gtd/         — Public, sanitized private-GTD starter, scripts, and Copilot skills
 ```
 
 ## Configuration Philosophy
@@ -50,6 +51,11 @@ copilot-cli/ — Public Copilot CLI setup guide (synced from private repo)
 - `docs/config-as-code.md` documents the generic lifecycle: Export → Curate → Extend → Test → Maintain.
 - `docs/v2-to-v3-migration.md` provides conversion guidance. Cross-references `microsoft/winget-dsc` docs but does not duplicate them.
 - The root `README.md` has an Improvements section tracking upstream issues we're waiting on (e.g., PowerShell/DSC#1521).
+- `gtd/` contains only a generic implementation pattern. Never copy personal tasks, family intake,
+  workplace source material, private repository URLs, or organization-specific integrations into
+  the public starter.
+- Changes under `gtd/starter/skills/` must keep each skill self-contained, generic, and usable
+  without Demitrius-specific paths or systems.
 
 ## Cross-References
 
@@ -60,6 +66,7 @@ copilot-cli/ — Public Copilot CLI setup guide (synced from private repo)
 
 - PSConf.eu-specific presentation content (stays in private prep).
 - Personal/proprietary information — this repo is public.
+- Real GTD commitments, personal context, external capture contents, or private-system data.
 - Raw exports — always curate before committing.
 - Transitive dependencies or packages the user didn't intentionally choose.
 
