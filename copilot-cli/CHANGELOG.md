@@ -4,6 +4,21 @@ All notable changes to the Copilot CLI setup guide are documented here.
 
 This changelog helps you follow the evolution of the guide and adopt new improvements as they're published.
 
+## 2026-08-10
+
+### Changed
+
+- Reworked setup as a preserve-first migration that inventories and backs up existing global
+  instructions, supplemental instructions, environment registrations, and skills.
+- Added guidance for classifying content into global instructions, supplemental instructions,
+  reusable skills, repository instructions, and external task systems.
+- Added a maintainable private-repository layout and a skill authoring example.
+- Added per-device registration for supplemental instructions and custom skills.
+- Replaced destructive setup commands with reversible migration steps.
+- Expanded verification, reload, multi-device synchronization, privacy, and optimization guidance.
+- Updated the Quick Start prompt to require a reviewed migration plan before changing existing
+  configuration.
+
 ## 2026-07-02
 
 ### Added
