@@ -1,0 +1,35 @@
+version: 1
+repository: owner/gtd
+
+sources:
+  - id: inbox
+    path: inbox.md
+    type: markdown-checkboxes
+    scope: inbox
+
+  - id: next-actions
+    path: next-actions.md
+    type: markdown-checkboxes
+    scope: next-action
+
+  - id: waiting-for
+    path: waiting-for.md
+    type: markdown-checkboxes
+    scope: waiting-for
+
+  - id: someday-maybe
+    path: someday-maybe.md
+    type: markdown-checkboxes
+    scope: someday-maybe
+
+  - id: projects
+    path: projects/index.md
+    type: markdown-checkboxes
+    scope: project
+
+  - id: tickler
+    path: tickler/*.md
+    type: dated-markdown-checkboxes
+    scope: tickler
+    include_when:
+      date: on-or-before-today

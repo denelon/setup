@@ -76,5 +76,7 @@ migration plan. Nothing should be overwritten without review.
 
 ## Related
 
+- [Copilot GTD Starter](../gtd/README.md) — Build a private, multi-device GTD system with reusable
+  Copilot skills.
 - [WinGet Configuration](../README.md) — The rest of this repo covers setting up a Windows machine
   with WinGet Configuration files.

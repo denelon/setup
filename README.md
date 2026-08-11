@@ -33,6 +33,7 @@ winget configure .\setup\v3\denelon.winget
 │   ├── config-as-code.md   Lifecycle: Export → Curate → Extend → Test → Maintain
 │   └── v2-to-v3-migration.md   Converting v2 configs to v3
 ├── copilot-cli/            Setting up persistent Copilot CLI instructions
+├── gtd/                    Public starter for a private, multi-device GTD system
 └── README.md               This file
 ```
 
@@ -43,6 +44,7 @@ winget configure .\setup\v3\denelon.winget
 | [Configuration as Code](docs/config-as-code.md) | The full lifecycle of managing your workstation as a declarative config |
 | [v2 to v3 Migration](docs/v2-to-v3-migration.md) | Converting existing DSC v2 configs to the dscv3 processor format |
 | [Copilot CLI Setup](copilot-cli/README.md) | Persistent Copilot CLI instructions that sync across machines |
+| [Copilot GTD Starter](gtd/README.md) | Private, Git-backed GTD system with validation and reusable skills |
 
 ## What's Configured
 
