@@ -4,6 +4,15 @@ All notable changes to the Copilot CLI setup guide are documented here.
 
 This changelog helps you follow the evolution of the guide and adopt new improvements as they're published.
 
+## 2026-08-22
+
+### Added
+
+- Added optional agent-host launcher guidance for distinct CLI and desktop app launch surfaces,
+  child-only diagnostics, managed PowerShell profile updates, a stable `%LOCALAPPDATA%` app
+  wrapper, idempotent verification, relaunch requirements, taskbar pin repair, and upgrade drift
+  checks.
+
 ## 2026-08-10
 
 ### Changed
