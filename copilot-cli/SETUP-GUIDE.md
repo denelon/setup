@@ -469,6 +469,65 @@ Manage plugins with `/plugin` or the `copilot plugin` command. Manage MCP server
 `copilot mcp`. Never copy another person's tool configuration without understanding its
 permissions, authentication, and data-access implications.
 
+### Optional Agent-Host Launcher
+
+An agent host or proxy can wrap Copilot as two distinct launch surfaces:
+
+- **CLI:** A PowerShell function starts the host, which then starts Copilot CLI.
+- **App:** A stable local wrapper starts the host, which then starts the installed desktop app.
+
+Give only the child process an explicit launch-surface marker such as `cli` or `app`. This marker is
+useful for diagnostics, but it is not proof that the host is active. Treat the session identifier
+injected by the host as the authoritative wiring check because it can only be supplied by a
+successfully hosted launch.
+
+#### Configure the CLI without replacing the PowerShell profile
+
+Manage a clearly delimited block in the user's PowerShell profile instead of replacing the file:
+
+```powershell
+# BEGIN managed Copilot host launcher
+function copilot {
+    # Pseudocode: set launch-surface marker to "cli" for the child only,
+    # then ask the discovered host executable to start Copilot CLI.
+}
+# END managed Copilot host launcher
+```
+
+An apply operation should add the block when absent and replace only that block when it already
+exists. A check-only operation should report missing, duplicate, or stale blocks without changing
+the profile. Content outside the delimiters must remain byte-for-byte unchanged.
+
+#### Configure the desktop app through a stable wrapper
+
+Place a hidden wrapper in a stable directory under `%LOCALAPPDATA%`, not beside a versioned app
+executable. The wrapper should:
+
+1. Discover the host executable at runtime rather than embedding its install path.
+2. Set the child-only launch-surface marker to `app`.
+3. Ask the host to start the registered desktop app without relying on a version-specific
+   executable path.
+
+Create or update the Start menu shortcut to target this wrapper while retaining the icon from the
+installed app. Keeping the wrapper path stable lets app updates replace versioned files without
+invalidating the shortcut.
+
+#### Apply, verify, and maintain
+
+Provide both idempotent apply and check-only modes. Before using apply against live configuration,
+test repeated apply operations and unrelated-profile preservation with temporary profile and
+wrapper paths. The second apply should produce no further changes, and sentinel content before and
+after the managed profile block should remain unchanged.
+
+Fully exit and relaunch Copilot after setup. Existing CLI and app processes cannot acquire
+MCP servers, tools, or other integrations that are injected only at process startup. Existing
+taskbar pins may also retain the old launch target; launch the app once from Start, then unpin and
+re-pin it if necessary.
+
+After upgrading either the host or the desktop app, rerun apply followed by check-only. This detects
+and repairs drift in the profile block, wrapper, shortcut target, app registration, and icon while
+leaving unrelated configuration untouched.
+
 ### Git Identity
 
 Set the commit author identity explicitly instead of relying on per-machine auto-detection:
